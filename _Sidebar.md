@@ -2,7 +2,7 @@
 ### [BlackHole (Soon)]()
 ### [BlueHorizon (Soon)]()
 ### [Automatic-PhpMyAdmin](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Automatic-PhpMyAdmin)
-* [Introduction]()
+* [Introduction](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Introduction)
 * [Installation]()
 * [Configuration]()
 * [Q&A]()
