@@ -1,4 +1,11 @@
-## Checking content
+# Prerequisites
+
+For the sake of this tutorial, we will assume that Pterodactyl, PhpMyAdmin and the database hosts are already configured and installed. If this is not the case, here are some tutorials that may help you from other sources:
+- [Pterodactyl](https://pterodactyl.io/project/introduction.html)
+- [Database Hosts](https://www.youtube.com/watch?v=C7Xo7WvHTYk)
+- [PhpMyAdmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-with-nginx-on-an-ubuntu-20-04-server)
+
+# Checking content
 In the .zip file downloaded after the purchase, and once unzipped, you will find three folders:
 - phpmyadmin : The files contained in this folder will allow the connection to PhpMyAdmin
 - phpmyadmin-api : This folder contains the different files allowing the API to work
@@ -6,14 +13,36 @@ In the .zip file downloaded after the purchase, and once unzipped, you will find
 
 If you are missing folders, download the addon again.
 
-## Installation of dependencies
+# Installing the API
 Let's start by installing the API. As the API is made in Python, we will need Python and PIP, the Python utility that allows dependencies management :
 
-### Ubuntu 18.04 or 20.04 : 
-##### Update the repository cache : `sudo apt update`
-- - Install software-properties-common to have access to add-apt-repository command : `sudo apt install software-properties-common`
-- - Add python3.8 repository : `sudo add-apt-repository ppa:deadsnakes/ppa`
-- - Update the repository cache again : `sudo apt update`
-- - Finally install python3.8 : `sudo apt install python3.8`
+## Ubuntu 18.04 or 20.04 : 
+By default, Python is already installed on Ubuntu. To check if this is the case, run this command : `python3`. Afterwards you should see a result like that :![What you should be getting](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/python3.png)
 
-- Debian : 
+(To exit python3, enter `exit()`)
+
+If the command does not exist, do : 
+```bash
+sudo apt-get install python3 python3-pip
+```
+You should be able to do the python3 command now.
+
+## Debian 9.4, 10 or 11 : 
+- [Debian 9.4 & 10](https://linuxize.com/post/how-to-install-python-3-8-on-debian-10/)
+- [Debian 11](https://www.linuxcapable.com/how-to-install-python-3-8-on-debian-11-bullseye/)
+
+## CentOS 8 and 9
+- [CentOS 8 & 9](https://computingforgeeks.com/install-latest-python-on-centos-linux/)
+
+We will now install the dependencies of this API, to do this, start by creating the folder where the different API files will be stored:
+
+```bash
+mkdir /var/www/pma_api && cd /var/www/pma_api
+```
+
+You can now upload all the files contained in the `phpmyadmin-api` folder of the downloaded .zip to the `pma_api` folder created just before.
+
+Then, install the dependencies :
+```bash
+python3 -m pip install -r requirements.txt
+```
