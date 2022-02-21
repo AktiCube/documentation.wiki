@@ -17,7 +17,9 @@ If you are missing folders, download the addon again.
 Let's start by installing the API. As the API is made in Python, we will need Python and PIP, the Python utility that allows dependencies management :
 
 ## Ubuntu 18.04 or 20.04 : 
-By default, Python is already installed on Ubuntu. To check if this is the case, run this command : `python3`. Afterwards you should see a result like that :![What you should be getting](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/python3.png)
+By default, Python is already installed on Ubuntu. To check if this is the case, run this command : `python3`. Afterwards you should see a result like that :
+
+![What you should be getting](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/python3.png)
 
 (To exit python3, enter `exit()`)
 
