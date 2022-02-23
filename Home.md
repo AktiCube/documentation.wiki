@@ -1,5 +1,5 @@
 # Welcome 
 #### Here are the different documentations available:
-- [BlackHole](https://pterodactyl.io/)
-- [BlueHorizon](https://pterodactyl.io/)
-- [Automatic-PhpMyAdmin](https://pterodactyl.io/)
+- [BlackHole]()
+- [BlueHorizon]()
+- [Automatic-PhpMyAdmin](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Automatic-PhpMyAdmin)
