@@ -5,7 +5,7 @@ For the sake of this tutorial, we will assume that Pterodactyl, PhpMyAdmin and t
 - [Database Hosts](https://www.youtube.com/watch?v=C7Xo7WvHTYk)
 - [PhpMyAdmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-with-nginx-on-an-ubuntu-20-04-server)
 
-Please note that if you get a problem during a step, feel free to join our <a href="https://discord.gg/we3WzvFM5C" target="_blank">Discord</a> to open a ticket.
+Please note that if you get a problem during a step, feel free to join our [Discord](https://discord.gg/we3WzvFM5C) to open a ticket.
 
 # Checking content
 In the .zip file downloaded after the purchase, and once unzipped, you will find three folders:
@@ -50,3 +50,13 @@ Then, install the dependencies :
 ```bash
 python3 -m pip install -r requirements.txt
 ```
+
+You can now upload the `pma_api.service` file located in the `phpmyadmin_api` folder in the `/etc/systemd/system/` folder.
+
+The service once set can then be activated:
+```
+sudo systemctl daemon-reload
+sudo systemctl enable pma_api.service
+```
+
+And that's it, the API is now installed.
