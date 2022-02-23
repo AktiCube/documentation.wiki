@@ -5,6 +5,8 @@ For the sake of this tutorial, we will assume that Pterodactyl, PhpMyAdmin and t
 - [Database Hosts](https://www.youtube.com/watch?v=C7Xo7WvHTYk)
 - [PhpMyAdmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-with-nginx-on-an-ubuntu-20-04-server)
 
+Please note that if you get a problem during a step, feel free to join our <a href="https://discord.gg/we3WzvFM5C" target="_blank">Discord</a> to open a ticket.
+
 # Checking content
 In the .zip file downloaded after the purchase, and once unzipped, you will find three folders:
 - phpmyadmin : The files contained in this folder will allow the connection to PhpMyAdmin
@@ -36,13 +38,13 @@ You should be able to do the python3 command now.
 ## CentOS 8 and 9
 - [CentOS 8 & 9](https://computingforgeeks.com/install-latest-python-on-centos-linux/)
 - - - 
-We will now install the dependencies of this API, to do this, start by creating the folder where the different API files will be stored:
+Now that `python3` is installed, we will install the dependencies of this API, to do this, start by creating the folder where the different API files will be stored:
 
 ```bash
 mkdir /var/www/pma_api && cd /var/www/pma_api
 ```
 
-Now that python3 is installed, you can upload all the files contained in the `phpmyadmin-api` folder of the downloaded .zip to the `pma_api` folder created just before.
+Afterwards you can upload all the files contained in the `phpmyadmin-api` folder of the downloaded .zip to the `pma_api` folder created just before.
 
 Then, install the dependencies :
 ```bash
