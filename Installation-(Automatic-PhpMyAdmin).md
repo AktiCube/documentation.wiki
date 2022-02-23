@@ -35,14 +35,14 @@ You should be able to do the python3 command now.
 
 ## CentOS 8 and 9
 - [CentOS 8 & 9](https://computingforgeeks.com/install-latest-python-on-centos-linux/)
-
+- - - 
 We will now install the dependencies of this API, to do this, start by creating the folder where the different API files will be stored:
 
 ```bash
 mkdir /var/www/pma_api && cd /var/www/pma_api
 ```
 
-You can now upload all the files contained in the `phpmyadmin-api` folder of the downloaded .zip to the `pma_api` folder created just before.
+Now that python3 is installed, you can upload all the files contained in the `phpmyadmin-api` folder of the downloaded .zip to the `pma_api` folder created just before.
 
 Then, install the dependencies :
 ```bash
