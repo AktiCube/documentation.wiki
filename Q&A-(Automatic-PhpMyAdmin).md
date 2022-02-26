@@ -20,7 +20,7 @@ $i = 4; // We start at 4 to make sure that the next host ID is 5
  * Fift server
  */
 $i++;
-$cfg['Servers'][$i]['verbose'] = 'node-01'; 
+$cfg['Servers'][$i]['verbose'] = 'example-1'; 
 $cfg['Servers'][$i]['host'] = 'localhost';
 $cfg['Servers'][$i]['auth_type']     = 'signon';
 $cfg['Servers'][$i]['SignonSession'] = 'TokenSession';
@@ -31,7 +31,7 @@ $cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
 * Sixth server
 */
 $i++;
-$cfg['Servers'][$i]['verbose'] = 'node-02';
+$cfg['Servers'][$i]['verbose'] = 'example-2';
 $cfg['Servers'][$i]['host'] = 'localhost2';
 $cfg['Servers'][$i]['auth_type']     = 'signon';
 $cfg['Servers'][$i]['SignonSession'] = 'TokenSession';
@@ -43,7 +43,7 @@ $cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
 * Seventh server
 */
 $i++;
-$cfg['Servers'][$i]['verbose'] = 'node-03'; 
+$cfg['Servers'][$i]['verbose'] = 'example-3'; 
 $cfg['Servers'][$i]['host'] = 'localhost3';
 $cfg['Servers'][$i]['auth_type']     = 'signon';
 $cfg['Servers'][$i]['SignonSession'] = 'TokenSession';
