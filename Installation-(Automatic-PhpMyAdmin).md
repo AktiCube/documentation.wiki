@@ -49,8 +49,8 @@ yarn install
 ## Configuration
 Now that everything is installed, there is only one file to modify to your needs before applying modifications to the panel. In the `/var/www/pterodactyl/resources/scripts/components/server/databases/DatabaseRow.tsx` file, change these variables to your need :
 1. `cookieName` (line 43) : The name of the Cookie stored in the browser of the client
-2. `domain` (line 44) : The domain set for the Cookie. If you have your Panel on **two different subdomains**, add a dot to the start of your domain.
-3. `pmaURL` (line 47) : The URL of your PhpMyAdmin installation. Don't remove the /token.php at the end.
+2. `domain`     (line 44) : The domain set for the Cookie. If you have your Panel on **two different subdomains**, add a dot to the start of your domain.
+3. `pmaURL`     (line 47) : The URL of your PhpMyAdmin installation. Don't remove the /token.php at the end.
 Now that everything is set, you can build Pterodactyl again to apply modifications :
 ```BASH
 cd /var/www/pterodactyl
@@ -58,3 +58,18 @@ yarn build:production
 ```
 ⚠️ It could take up to 5 minutes to build the panel.
 # Installing PhpMyAdmin side
+Like Pterodactyl side, upload all the files of the folder `phpmyadmin` of the .zip that you downloaded in the folder of your PhpMyAdmin installation.
+Then, you will need to modify configuration for the host in `config.inc.php` by adding these lines : 
+```PHP
+$cfg['Servers'][$i]['auth_type']     = 'signon';
+$cfg['Servers'][$i]['SignonSession'] = 'TokenSession';
+$cfg['Servers'][$i]['SignonURL']     = 'token.php';
+$cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
+```
+You can now edit the file token.php that you just uploaded to your needs : 
+
+1. `$encryption_key` (line 14) and `$encryption_iv` (line 16) : These variables must have the same values set in the Pterodactyl side.
+2. `$cookie_name`                                   (line 18) : The name of the cookie to get data from, must be the same as in Pterodactyl side.
+3. `$host`                                          (line 20) : The domain of the cookie, like the cookie name, must be the same as in Pterodactyl side.
+
+The addon is now fully configured. If you get any problem or any error, do not hesitate to open a ticket on our [Discord](https://discord.gg/we3WzvFM5C).
