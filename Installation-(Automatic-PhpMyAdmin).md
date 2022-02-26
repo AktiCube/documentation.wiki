@@ -47,16 +47,31 @@ cd /var/www/pterodactyl
 yarn install
 ```
 ## Configuration
+### Front-end
 Now that everything is installed, there is only one file to modify to your needs before applying modifications to the panel. In the `/var/www/pterodactyl/resources/scripts/components/server/databases/DatabaseRow.tsx` file, change these variables to your need :
 1. `cookieName` (line 43) : The name of the Cookie stored in the browser of the client
 2. `domain`     (line 44) : The domain set for the Cookie. If you have your Panel on **two different subdomains**, add a dot to the start of your domain.
 3. `pmaURL`     (line 47) : The URL of your PhpMyAdmin installation. Don't remove the /token.php at the end.
+
+![Variables to change](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/variablestoedit.png)
+
 Now that everything is set, you can build Pterodactyl again to apply modifications :
 ```BASH
 cd /var/www/pterodactyl
 yarn build:production
 ```
 ⚠️ It could take up to 5 minutes to build the panel.
+
+The front-end of Pterodactyl is now ready. You should see the button to access the database displayed : 
+![Database Row](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/databaseexample.png)
+
+### Back-end
+For the back-end modification, there is also only one file to modify to your needs. In the `/var/www/pterodactyl/app/Http/Controllers/Api/Client/Servers/DatabaseController.php` file, change these variable to your needs :
+1. `$encryption_key` (line 134) : For this variable, you will have to generate a sequence of letters of the length of your choice. This sequence of letters will allow the encryption of the connection information to the database. You must not give it to anyone under any circumstances. To generate one, use the site [passwordsgenerator.net](https://passwordsgenerator.net) and select only upper and lower case letters.
+2. `$encryption_iv`  (line 136) : Like the other variable, you will have to generate a sequence of 16 random numbers. You can use the same site as before but select only the numbers.
+
+Then, you just need to save the files, and the back-end of Pterodactyl is now finished.
+
 # Installing PhpMyAdmin side
 Like Pterodactyl side, upload all the files of the folder `phpmyadmin` of the .zip that you downloaded in the folder of your PhpMyAdmin installation.
 Then, you will need to modify configuration for the host in `config.inc.php` by adding these lines : 
@@ -71,5 +86,5 @@ You can now edit the file token.php that you just uploaded to your needs :
 1. `$encryption_key` (line 14) and `$encryption_iv` (line 16) : These variables must have the same values set in the Pterodactyl side.
 2. `$cookie_name`                                   (line 18) : The name of the cookie to get data from, must be the same as in Pterodactyl side.
 3. `$host`                                          (line 20) : The domain of the cookie, like the cookie name, must be the same as in Pterodactyl side.
-
+⚠️ Please note that the database host ID configured in Pterodactyl must have the same ID as for the host in the PhpMyAdmin configuration. More information here.
 The addon is now fully configured. If you get any problem or any error, do not hesitate to open a ticket on our [Discord](https://discord.gg/we3WzvFM5C).
