@@ -81,6 +81,22 @@ $cfg['Servers'][$i]['SignonSession'] = 'TokenSession';
 $cfg['Servers'][$i]['SignonURL']     = 'token.php';
 $cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
 ```
+
+A server configuration should now look like this for example:
+```PHP
+$i++;
+$cfg['Servers'][$i]['verbose'] = 'example'; 
+$cfg['Servers'][$i]['connect_type'] = 'tcp';
+$cfg['Servers'][$i]['host'] = 'localhost';
+$cfg['Servers'][$i]['compress'] = false;
+$cfg['Servers'][$i]['AllowRoot'] = false;
+$cfg['Servers'][$i]['ForceSSL'] = true;
+$cfg['Servers'][$i]['auth_type']     = 'signon';
+$cfg['Servers'][$i]['SignonSession'] = 'TokenSession';
+$cfg['Servers'][$i]['SignonURL']     = 'token.php';
+$cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
+```
+
 You can now edit the file token.php that you just uploaded to your needs : 
 
 1. `$encryption_key` (line 14) and `$encryption_iv` (line 16) : These variables must have the same values set in the Pterodactyl side.
