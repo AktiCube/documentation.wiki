@@ -4,5 +4,4 @@
 ### [Automatic-PhpMyAdmin](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Automatic-PhpMyAdmin)
 * [Introduction](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Introduction--(Automatic-PhpMyAdmin))
 * [Installation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(Automatic-PhpMyAdmin))
-* [Configuration]()
 * [Q&A]()
