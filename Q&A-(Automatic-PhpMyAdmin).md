@@ -50,3 +50,5 @@ $cfg['Servers'][$i]['SignonSession'] = 'TokenSession';
 $cfg['Servers'][$i]['SignonURL']     = 'token.php';
 $cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
 ```
+
+If you got any idea of a good question to add here, don't hesitate to tell use on our [Discord](https://discord.gg/we3WzvFM5C)
