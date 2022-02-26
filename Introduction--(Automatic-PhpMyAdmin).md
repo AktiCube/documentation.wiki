@@ -1,4 +1,4 @@
-This addon allows a user to automatically connect to a database on PhpMyAdmin. To achieve this, this addon modifies Pterodactyl, PhpMyAdmin and finally puts an API locally. The API is necessary to ensure that the connection information is secure when exchanged and that a bad person cannot access the database of this user.
+This addon allows a user to automatically connect to a database on PhpMyAdmin. To achieve this, this addon modifies Pterodactyl and PhpMyAdmin.
 
 ### Please note that by purchasing and using this addon, you agree that :
 - You will not share it. *You are the sole owner and user of this addon*.
