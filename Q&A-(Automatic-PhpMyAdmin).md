@@ -51,7 +51,7 @@ $cfg['Servers'][$i]['SignonURL']     = 'token.php';
 $cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
 ```
 
-### How can I connect with the basic interface of PHPMyAdmin ?
+### Q: How can I connect with the basic interface of PHPMyAdmin ?
 With the use of `signon` for the authentication mode, it is impossible to put in addition the `cookie` mode which is the one which allows the usual connection. To solve this problem, you have to make a new connection host but not specify the authentication mode. 
 
 Example : 
