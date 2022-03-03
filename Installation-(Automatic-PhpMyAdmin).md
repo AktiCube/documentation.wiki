@@ -105,4 +105,4 @@ You can now edit the file token.php that you just uploaded to your needs :
 
 ⚠️ Please note that the database host ID configured in Pterodactyl must have the same ID as for the host in the PhpMyAdmin configuration. More information [here](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Q&A-(Automatic-PhpMyAdmin)#q-why-do-the-database-host-ids-of-pterodactyl-have-to-be-in-line-with-those-defined-in-the-phpmyadmin-configuration).
 
-The addon is now fully configured. If you get any problem or any error, do not hesitate to open a ticket on our [Discord](https://discord.gg/we3WzvFM5C).
+The addon is now fully configured. You can use it perfectly.
