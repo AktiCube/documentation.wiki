@@ -50,7 +50,7 @@ yarn install
 ### Front-end
 Now that everything is installed, there is only one file to modify to your needs before applying modifications to the panel. In the `/var/www/pterodactyl/resources/scripts/components/server/databases/DatabaseRow.tsx` file, change these variables to your need :
 1. `cookieName` (line 43) : The name of the Cookie stored in the browser of the client
-2. `domain`     (line 44) : The domain set for the Cookie. If you have your Panel on **two different subdomains**, add a dot to the start of your domain.
+2. `domain`     (line 44) : The domain set for the Cookie. **If you have your Panel on two different subdomains, add a dot to the start of your domain. More information [here](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Q&A-(Automatic-PhpMyAdmin)#q-why-should-i-put-a--at-the-beginning-of-my-domain-name-when-my-pterodactyl-and-phpmyadmin-installation-are-on-a-different-subdomain)**
 3. `pmaURL`     (line 47) : The URL of your PhpMyAdmin installation. Don't remove the /token.php at the end.
 
 ![Variables to change](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/variablestoedit.png)
