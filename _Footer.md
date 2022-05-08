@@ -1,1 +1,1 @@
-If you got any idea to add to the documentation or you have a problem for a specific step, don't hesitate to tell use on our [Discord](https://discord.gg/we3WzvFM5C) by opening a ticket.
+### If you got any idea to add to the documentation or you have a problem for a specific step, don't hesitate to tell use on our [Discord](https://discord.gg/we3WzvFM5C) by opening a ticket.
