@@ -86,12 +86,12 @@ $cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
 A server configuration should now look like this for example:
 ```PHP
 $i++;
-$cfg['Servers'][$i]['verbose'] = 'example'; 
-$cfg['Servers'][$i]['connect_type'] = 'tcp';
-$cfg['Servers'][$i]['host'] = 'localhost';
-$cfg['Servers'][$i]['compress'] = false;
-$cfg['Servers'][$i]['AllowRoot'] = false;
-$cfg['Servers'][$i]['ForceSSL'] = true;
+$cfg['Servers'][$i]['verbose']       = 'example'; 
+$cfg['Servers'][$i]['connect_type']  = 'tcp';
+$cfg['Servers'][$i]['host']          = 'localhost';
+$cfg['Servers'][$i]['compress']      = false;
+$cfg['Servers'][$i]['AllowRoot']     = false;
+$cfg['Servers'][$i]['ForceSSL']      = true;
 $cfg['Servers'][$i]['auth_type']     = 'signon';
 $cfg['Servers'][$i]['SignonSession'] = 'TokenSession';
 $cfg['Servers'][$i]['SignonURL']     = 'token.php';
