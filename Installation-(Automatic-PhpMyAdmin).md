@@ -16,6 +16,7 @@ If you are missing folders, download the addon again.
 
 # Installing Pterodactyl Side
 First, upload all the files present in the folder `pterodactyl` of the downloaded .zip into the folder `/var/www/pterodactyl` of your machine.
+**If you have a version of Pterodactyl prior to 1.8, use the files contained in the `pterodactyl/1.X.X` folder, if your version of Pterodactyl is 1.8 or more, use the files contained in the `1.8.X` folder**
 Then, we will install NodeJS and yarn, if you already have these two elements, you can go to [the next step](#configuration).
 
 ## Installing NodeJS and yarn
