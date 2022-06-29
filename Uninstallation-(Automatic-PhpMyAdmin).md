@@ -1,1 +1,50 @@
-d
+# Pterodactyl
+### Remove the changed files and replace them with the originals
+With this addon, 6 files are modified and 1 is added, so let's start with the modified ones that must be returned to their original state.
+The list below contains the file to be modified, and the attached link the original file to be used to replace the file to be modified
+
+### For Pterodactyl 1.9 and higher :
+- [`app/Http/Controllers/Api/Client/Servers/DatabaseController.php`](https://github.com/pterodactyl/panel/blob/release/v1.9.1/app/Http/Controllers/Api/Client/Servers/DatabaseController.php)
+- [`app/Models/Permission.php`](https://github.com/pterodactyl/panel/blob/release/v1.9.1/app/Models/Permission.php)
+- [`app/Services/Databases/DatabaseManagementService.php`](https://github.com/pterodactyl/panel/blob/release/v1.9.1/app/Services/Databases/DatabaseManagementService.php)
+- [`routes/api-client.php`](https://github.com/pterodactyl/panel/blob/release/v1.9.1/routes/api-client.php)
+- [`resources/scripts/components/server/databases/DatabaseRow.tsx`](https://github.com/pterodactyl/panel/blob/release/v1.9.1/resources/scripts/components/server/databases/DatabaseRow.tsx)
+- Delete `resources/scripts/api/server/databases/gettokenDatabase.ts`
+- Delete `app/Http/Requests/Api/Client/Servers/Databases/GetTokenDatabaseRequest.php`
+
+### For Pterodactyl 1.8.X:
+- [`app/Http/Controllers/Api/Client/Servers/DatabaseController.php`](https://github.com/pterodactyl/panel/blob/release/v1.8.1/app/Http/Controllers/Api/Client/Servers/DatabaseController.php)
+- [`app/Models/Permission.php`](https://github.com/pterodactyl/panel/blob/release/v1.8.1/app/Models/Permission.php)
+- [`app/Services/Databases/DatabaseManagementService.php`](https://github.com/pterodactyl/panel/blob/release/v1.8.1/app/Services/Databases/DatabaseManagementService.php)
+- [`routes/api-client.php`](https://github.com/pterodactyl/panel/blob/release/v1.8.1/routes/api-client.php)
+- [`resources/scripts/components/server/databases/DatabaseRow.tsx`](https://github.com/pterodactyl/panel/blob/release/v1.8.1/resources/scripts/components/server/databases/DatabaseRow.tsx)
+- Delete `resources/scripts/api/server/databases/gettokenDatabase.ts`
+- Delete `app/Http/Requests/Api/Client/Servers/Databases/GetTokenDatabaseRequest.php`
+
+### For Pterodactyl prior to 1.8 :
+- [`app/Http/Controllers/Api/Client/Servers/DatabaseController.php`](https://github.com/pterodactyl/panel/blob/release/v1.7.0/app/Http/Controllers/Api/Client/Servers/DatabaseController.php)
+- [`app/Models/Permission.php`](https://github.com/pterodactyl/panel/blob/release/v1.7.0/app/Models/Permission.php)
+- [`app/Services/Databases/DatabaseManagementService.php`](https://github.com/pterodactyl/panel/blob/release/v1.7.0/app/Services/Databases/DatabaseManagementService.php)
+- [`routes/api-client.php`](https://github.com/pterodactyl/panel/blob/release/v1.7.0/routes/api-client.php)
+- [`resources/scripts/components/server/databases/DatabaseRow.tsx`](https://github.com/pterodactyl/panel/blob/release/v1.7.0/resources/scripts/components/server/databases/DatabaseRow.tsx)
+- Delete `resources/scripts/api/server/databases/gettokenDatabase.ts`
+- Delete `app/Http/Requests/Api/Client/Servers/Databases/GetTokenDatabaseRequest.php`
+
+Now that all the files modified by the addon are back to their original content, you can rebuild the panel by running these commands in your SSH terminal:
+```BASH
+cd /var/www/pterodactyl
+yarn build:production
+```
+
+# PhpMyAdmin
+- Delete `token.php`
+- Delete `token-logout.php`
+
+Don't forget to remove all these lines from every server from your config files : 
+```PHP
+$cfg['Servers'][$i]['SignonSession'] = 'TokenSession';
+$cfg['Servers'][$i]['SignonURL']     = 'token.php';
+$cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
+```
+
+Automatic-PHPMyAdmin is now uninstalled from your system.
