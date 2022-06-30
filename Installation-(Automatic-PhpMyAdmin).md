@@ -59,12 +59,12 @@ Now that everything is installed, there is only one file to modify to your needs
 
 ![Variables to change](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/variablestoedit.png)
 
-Now that everything is set, you can build Pterodactyl again to apply modifications :
+Now that everything is set, you can build Pterodactyl to apply modifications :
 ```BASH
 cd /var/www/pterodactyl
 yarn build:production
 ```
-⚠️ It could take up to 5 minutes to build the panel.
+⚠️ It could take up to 5 minutes to build the panel. **Do not forget that any modification that you will make to DatabaseRow.tsx will have to be updated by running these commands again**
 
 The front-end of Pterodactyl is now ready. You should see the button to access the database displayed : 
 ![Database Row](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/databaseexample.png)
