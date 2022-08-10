@@ -36,7 +36,7 @@ cd /var/www/pterodactyl
 yarn build:production
 ```
 
-# PhpMyAdmin
+# phpMyAdmin
 - Delete `token.php`
 - Delete `token-logout.php`
 
@@ -47,4 +47,4 @@ $cfg['Servers'][$i]['SignonURL']     = 'token.php';
 $cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
 ```
 
-Automatic-PHPMyAdmin is now uninstalled from your system.
+Automatic-phpMyAdmin is now uninstalled from your system.
