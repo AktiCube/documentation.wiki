@@ -1,4 +1,4 @@
-This addon allows a user to automatically connect to a database on PhpMyAdmin. To achieve this, this addon modifies Pterodactyl and PhpMyAdmin.
+This addon allows a user to automatically connect to a database on phpMyAdmin. To achieve this, this addon modifies Pterodactyl and phpMyAdmin.
 
 ### Please note that by purchasing and using this addon, you agree that :
 - You will not share it. *You are the sole owner and user of this addon*.
@@ -9,4 +9,4 @@ This addon allows a user to automatically connect to a database on PhpMyAdmin. T
 
 In the event of non-compliance with these terms of use, access and use of this addon may be withdrawn.
 
-If you agree to these terms of use, we can now proceed with the [installation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(Automatic-PhpMyAdmin)).
+If you agree to these terms of use, we can now proceed with the [installation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(Automatic-phpMyAdmin)).
