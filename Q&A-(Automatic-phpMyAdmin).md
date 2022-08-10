@@ -1,4 +1,4 @@
-### Q: Why do the database host IDs of Pterodactyl have to be in line with those defined in the PHPMyAdmin configuration?
+### Q: Why do the database host IDs of Pterodactyl have to be in line with those defined in the phpMyAdmin configuration?
 The Pterodactyl database host ID is the number at the very beginning of the host information line (highlighted in red):
 
 ![Database Hosts](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/databasehosts.png)
@@ -7,7 +7,7 @@ Let's say the host IDs are 5, 6 and 7 like this:
 
 ![Database Hosts Example](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/databasehostsexample.png)
 
-The PHPMyAdmin configuration of the database hosts will therefore look like this:
+The phpMyAdmin configuration of the database hosts will therefore look like this:
 ```PHP
 /**
  * Servers configuration
@@ -51,7 +51,7 @@ $cfg['Servers'][$i]['SignonURL']     = 'token.php';
 $cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
 ```
 
-### Q: How can I connect with the basic interface of PHPMyAdmin?
+### Q: How can I connect with the basic interface of phpMyAdmin ?
 With the use of `signon` for the authentication mode, it is impossible to put in addition the `cookie` mode which is the one which allows the usual connection. To solve this problem, you have to make a new connection host but not specify the authentication mode. 
 
 Example : 
@@ -80,15 +80,15 @@ Now you can connect normally to your Database Host by adding `?server=X` at the 
 
 For our example, the url will look like this : `https://database.example.xyz?server=2`
 
-### Q: Why should I put a . at the beginning of my domain name when my Pterodactyl and PhpMyAdmin installation are on a different subdomain?
-Let's say your Pterodactyl installation is on the subdomain `panel.example.xyz`, and your PHPMyAdmin installation is on the subdomain `database.example.xyz`. 
+### Q: Why should I put a . at the beginning of my domain name when my Pterodactyl and phpMyAdmin installation are on a different subdomain?
+Let's say your Pterodactyl installation is on the subdomain `panel.example.xyz`, and your phpMyAdmin installation is on the subdomain `database.example.xyz`. 
 
 So you will need to put in the `DatabaseRow.tsx` file of your Pterodactyl installation on line 44 like this:
 ```JS
 const domain = '.example.xyz';
 ```
 
-And in the `token.php` file of your PHPMyAdmin installation at line 20 like this :
+And in the `token.php` file of your phpMyAdmin installation at line 20 like this :
 ```PHP
 $host = '.example.xyz';
 ```
