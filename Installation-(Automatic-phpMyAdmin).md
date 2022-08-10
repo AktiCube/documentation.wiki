@@ -1,15 +1,15 @@
 # Prerequisites
 
-For the sake of this tutorial, we will assume that Pterodactyl, PhpMyAdmin and the database hosts are already configured and installed. If this is not the case, here are some tutorials that may help you from other sources:
+For the sake of this tutorial, we will assume that Pterodactyl, phpMyAdmin and the database hosts are already configured and installed. If this is not the case, here are some tutorials that may help you from other sources:
 - [Pterodactyl](https://pterodactyl.io/project/introduction.html)
 - [Database Hosts](https://www.youtube.com/watch?v=C7Xo7WvHTYk)
-- [PhpMyAdmin (Tutorial will be made later)]()
+- [phpMyAdmin (Tutorial will be made later)]()
 
 Please note that if you get a problem during a step, feel free to join our [Discord](https://discord.gg/we3WzvFM5C) to open a ticket.
 
 # Checking content
 In the .zip file downloaded after the purchase, and once unzipped, you will find three folders:
-- phpmyadmin : The files contained in this folder will allow the connection to PhpMyAdmin
+- phpmyadmin : The files contained in this folder will allow the connection to phpMyAdmin
 - pterodactyl : It contains all the modifications brought to Pterodactyl
 
 If you are missing folders, download the addon again.
@@ -54,8 +54,8 @@ yarn install
 ### Front-end
 Now that everything is installed, there is only one file to modify to your needs before applying modifications to the panel. In the `/var/www/pterodactyl/resources/scripts/components/server/databases/DatabaseRow.tsx` file, change these variables to your need :
 1. `cookieName` (line 43) : The name of the Cookie stored in the browser of the client
-2. `domain`     (line 44) : The domain set for the Cookie. **If your Pterodactyl panel and PhpMyAdmin are on two different subdomains, add a dot at the beginning of your domain. More information [here](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Q&A-(Automatic-PhpMyAdmin)#q-why-should-i-put-a--at-the-beginning-of-my-domain-name-when-my-pterodactyl-and-phpmyadmin-installation-are-on-a-different-subdomain)**
-3. `pmaURL`     (line 47) : The URL of your PhpMyAdmin installation. Don't remove the /token.php at the end.
+2. `domain`     (line 44) : The domain set for the Cookie. **If your Pterodactyl panel and phpMyAdmin are on two different subdomains, add a dot at the beginning of your domain. More information [here](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Q&A-(Automatic-phpMyAdmin)#q-why-should-i-put-a--at-the-beginning-of-my-domain-name-when-my-pterodactyl-and-phpmyadmin-installation-are-on-a-different-subdomain)**
+3. `pmaURL`     (line 47) : The URL of your phpMyAdmin installation. Don't remove the /token.php at the end.
 
 ![Variables to change](https://raw.githubusercontent.com/AktiCube/themes-and-addons-documentation/main/images/automatic-phpmyadmin/variablestoedit.png)
 
@@ -76,8 +76,8 @@ For the back-end modification, there is also only one file to modify to your nee
 
 Then, you just need to save the files, and the back-end of Pterodactyl is now finished.
 
-# Installing PhpMyAdmin side
-Like Pterodactyl side, upload all the files of the folder `phpmyadmin` of the .zip that you downloaded in the folder of your PhpMyAdmin installation.
+# Installing phpMyAdmin side
+Like Pterodactyl side, upload all the files of the folder `phpmyadmin` of the .zip that you downloaded in the folder of your phpMyAdmin installation.
 Then, you will need to modify configuration for the host in `config.inc.php` by adding these lines : 
 ```PHP
 $cfg['Servers'][$i]['auth_type']     = 'signon';
@@ -107,6 +107,6 @@ You can now edit the file token.php that you just uploaded to your needs :
 2. `$cookie_name`                                   (line 18) : The name of the cookie to get data from, must be the same as in Pterodactyl side.
 3. `$host`                                          (line 20) : The domain of the cookie, like the cookie name, must be the same as in Pterodactyl side.
 
-⚠️ Please note that the database host ID configured in Pterodactyl must have the same ID as for the host in the PhpMyAdmin configuration. More information [here](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Q&A-(Automatic-PhpMyAdmin)#q-why-do-the-database-host-ids-of-pterodactyl-have-to-be-in-line-with-those-defined-in-the-phpmyadmin-configuration).
+⚠️ Please note that the database host ID configured in Pterodactyl must have the same ID as for the host in the phpMyAdmin configuration. More information [here](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Q&A-(Automatic-phpMyAdmin)#q-why-do-the-database-host-ids-of-pterodactyl-have-to-be-in-line-with-those-defined-in-the-phpmyadmin-configuration).
 
 The addon is now fully configured. You can use it perfectly.
