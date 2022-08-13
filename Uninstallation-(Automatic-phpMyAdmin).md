@@ -3,7 +3,16 @@
 With this addon, 6 files are modified and 1 is added, so let's start with the modified ones that must be returned to their original state.
 The list below contains the file to be modified, and the attached link the original file to be used to replace the file to be modified
 
-### For Pterodactyl 1.9 and higher :
+### For Pterodactyl 1.10 and higher:
+- [`app/Http/Controllers/Api/Client/Servers/DatabaseController.php`](https://github.com/pterodactyl/panel/blob/release/v1.10.1/app/Http/Controllers/Api/Client/Servers/DatabaseController.php)
+- [`app/Models/Permission.php`](https://github.com/pterodactyl/panel/blob/release/v1.10.1/app/Models/Permission.php)
+- [`app/Services/Databases/DatabaseManagementService.php`](https://github.com/pterodactyl/panel/blob/release/v1.10.1/app/Services/Databases/DatabaseManagementService.php)
+- [`routes/api-client.php`](https://github.com/pterodactyl/panel/blob/release/v1.10.1/routes/api-client.php)
+- [`resources/scripts/components/server/databases/DatabaseRow.tsx`](https://github.com/pterodactyl/panel/blob/release/v1.10.1/resources/scripts/components/server/databases/DatabaseRow.tsx)
+- Delete `resources/scripts/api/server/databases/gettokenDatabase.ts`
+- Delete `app/Http/Requests/Api/Client/Servers/Databases/GetTokenDatabaseRequest.php`
+
+### For Pterodactyl 1.9:
 - [`app/Http/Controllers/Api/Client/Servers/DatabaseController.php`](https://github.com/pterodactyl/panel/blob/release/v1.9.2/app/Http/Controllers/Api/Client/Servers/DatabaseController.php)
 - [`app/Models/Permission.php`](https://github.com/pterodactyl/panel/blob/release/v1.9.2/app/Models/Permission.php)
 - [`app/Services/Databases/DatabaseManagementService.php`](https://github.com/pterodactyl/panel/blob/release/v1.9.2/app/Services/Databases/DatabaseManagementService.php)
