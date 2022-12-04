@@ -3,7 +3,7 @@
 Let's start with the modified files that must be returned to their original state.
 The list below contains the file to be modified, and the attached link the original file to be used to replace the file to be modified
 
-### For Pterodactyl 1.10 and higher:
+### For Pterodactyl 1.10 and higher (Automatic-phpMyAdmin < 2.0.0):
 - [`app/Http/Controllers/Api/Client/Servers/DatabaseController.php`](https://github.com/pterodactyl/panel/blob/release/v1.10.1/app/Http/Controllers/Api/Client/Servers/DatabaseController.php)
 - [`app/Models/Permission.php`](https://github.com/pterodactyl/panel/blob/release/v1.10.1/app/Models/Permission.php)
 - [`app/Services/Databases/DatabaseManagementService.php`](https://github.com/pterodactyl/panel/blob/release/v1.10.1/app/Services/Databases/DatabaseManagementService.php)
@@ -12,7 +12,7 @@ The list below contains the file to be modified, and the attached link the origi
 - Delete `resources/scripts/api/server/databases/gettokenDatabase.ts`
 - Delete `app/Http/Requests/Api/Client/Servers/Databases/GetTokenDatabaseRequest.php`
 
-### For Pterodactyl 1.9:
+### For Pterodactyl 1.9 (Automatic-phpMyAdmin < 2.0.0):
 - [`app/Http/Controllers/Api/Client/Servers/DatabaseController.php`](https://github.com/pterodactyl/panel/blob/release/v1.9.2/app/Http/Controllers/Api/Client/Servers/DatabaseController.php)
 - [`app/Models/Permission.php`](https://github.com/pterodactyl/panel/blob/release/v1.9.2/app/Models/Permission.php)
 - [`app/Services/Databases/DatabaseManagementService.php`](https://github.com/pterodactyl/panel/blob/release/v1.9.2/app/Services/Databases/DatabaseManagementService.php)
@@ -21,7 +21,7 @@ The list below contains the file to be modified, and the attached link the origi
 - Delete `resources/scripts/api/server/databases/gettokenDatabase.ts`
 - Delete `app/Http/Requests/Api/Client/Servers/Databases/GetTokenDatabaseRequest.php`
 
-### For Pterodactyl 1.8.X:
+### For Pterodactyl 1.8.X (Automatic-phpMyAdmin < 2.0.0):
 - [`app/Http/Controllers/Api/Client/Servers/DatabaseController.php`](https://github.com/pterodactyl/panel/blob/release/v1.8.1/app/Http/Controllers/Api/Client/Servers/DatabaseController.php)
 - [`app/Models/Permission.php`](https://github.com/pterodactyl/panel/blob/release/v1.8.1/app/Models/Permission.php)
 - [`app/Services/Databases/DatabaseManagementService.php`](https://github.com/pterodactyl/panel/blob/release/v1.8.1/app/Services/Databases/DatabaseManagementService.php)
@@ -30,7 +30,7 @@ The list below contains the file to be modified, and the attached link the origi
 - Delete `resources/scripts/api/server/databases/gettokenDatabase.ts`
 - Delete `app/Http/Requests/Api/Client/Servers/Databases/GetTokenDatabaseRequest.php`
 
-### For Pterodactyl prior to 1.8 :
+### For Pterodactyl prior to 1.8 (Automatic-phpMyAdmin < 2.0.0):
 - [`app/Http/Controllers/Api/Client/Servers/DatabaseController.php`](https://github.com/pterodactyl/panel/blob/release/v1.7.0/app/Http/Controllers/Api/Client/Servers/DatabaseController.php)
 - [`app/Models/Permission.php`](https://github.com/pterodactyl/panel/blob/release/v1.7.0/app/Models/Permission.php)
 - [`app/Services/Databases/DatabaseManagementService.php`](https://github.com/pterodactyl/panel/blob/release/v1.7.0/app/Services/Databases/DatabaseManagementService.php)
