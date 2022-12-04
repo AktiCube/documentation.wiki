@@ -23,7 +23,7 @@ This will now appear with 3 options, you will want to select option **2**
 
 Next, it will ask you for your domain.| ```EG. store.lunashosting.online```
 
-# Installing phpMyAdmin website
+# Installing phpMyAdmin
 
 ### Ubuntu and Debian : 
 
