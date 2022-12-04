@@ -5,7 +5,7 @@ For the sake of this tutorial, we will assume that NGINX and Certbot are already
 - [NGINX Installation](https://www.nginx.com/resources/wiki/start/topics/tutorials/install/)
 - [Certbot Installation](https://certbot.eff.org/)
 
-# Obtaining a Certificate for your PHPMyAdmin Domain!
+# Obtaining a Certificate for your phpMyAdmin domain
 
 First of all, we are going to make sure NGINX is off while we obtain the certificate. We are going to do this by executing this command:
 
@@ -23,7 +23,7 @@ This will now appear with 3 options, you will want to select option **2**
 
 Next, it will ask you for your domain.| ```EG. store.lunashosting.online```
 
-# Installing PHPMyAdmin website!
+# Installing phpMyAdmin website
 
 ### Ubuntu and Debian : 
 
@@ -45,7 +45,7 @@ cd /var/www/phpmyadmin
 rm -rf phpMyAdmin-5.2.0-all-languages
 ```
 
-Now that we have installed PHPMyAdmin we are going to setup the phpmyadmin nginx configuration file! Execute these commands
+Now that we have installed phpMyAdmin we are going to setup the phpMyAdmin nginx configuration file. Execute these commands :
 
 ```
 nano /etc/nginx/sites-available/phpmyadmin.conf
@@ -97,7 +97,7 @@ ln -s /etc/nginx/sites-available/phpmyadmin.conf /etc/nginx/sites-enabled/phpmya
 systemctl restart nginx
 ```
 
-PHPMyAdmin is now fully configured. You can use it perfectly at the domain you have set! Please make sure to remember to use `https` instead of `http`!
+phpMyAdmin is now fully configured. You can use it perfectly at the domain you have set! Please make sure to remember to use `https` instead of `http`!
 
 
 
