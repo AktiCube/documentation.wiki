@@ -84,6 +84,7 @@ server {
 ```
 
 **⚠️ Warning ⚠️**
+
 This configuration will work if you are using PHP 8.1, replace the line `fastcgi_pass` with the PHP version installed on your system.
 
 Once we have done that we are going to execute the following commands to finish the installation!
