@@ -73,7 +73,7 @@ server {
 
   location ~ .php$ {
     include snippets/fastcgi-php.conf;
-    fastcgi_pass unix:/run/php/php8.0-fpm.sock;
+    fastcgi_pass unix:/run/php/php8.1-fpm.sock;
   }
 
   ssl_certificate /etc/letsencrypt/live/<domain>/fullchain.pem;
@@ -82,6 +82,9 @@ server {
   ssl_protocols TLSv1.2 TLSv1.3;
 }
 ```
+
+**⚠️ Warning ⚠️**
+This configuration will work if you are using PHP 8.1, replace the line `fastcgi_pass` with the PHP version installed on your system.
 
 Once we have done that we are going to execute the following commands to finish the installation!
 
@@ -93,7 +96,7 @@ ln -s /etc/nginx/sites-available/phpmyadmin.conf /etc/nginx/sites-enabled/phpmya
 systemctl restart nginx
 ```
 
-PHPMyAdmin is now fully configured. You can use it perfectly at the domain you have set! Please make sure to remember to use ```https``` instead of ```http```!
+PHPMyAdmin is now fully configured. You can use it perfectly at the domain you have set! Please make sure to remember to use `https` instead of `http`!
 
 
 
