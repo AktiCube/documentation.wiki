@@ -21,7 +21,7 @@ certbot certonly
 
 This will now appear with 3 options, you will want to select option **2**
 
-Next, it will ask you for your domain. Please do not include https:// | ```EG. store.lunashosting.online```
+Next, it will ask you for your domain.| ```EG. store.lunashosting.online```
 
 # Installing PHPMyAdmin website!
 
