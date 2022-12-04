@@ -6,26 +6,26 @@ Example :
 $i = 0;
 
 /**
- * First server used for connection with Pterodactyl
+ * First server used for normal connection.
  */
-$i++;
-$cfg['Servers'][$i]['verbose'] = 'example-1'; 
+$i++; // <- We increment of 1 the $i value, so this configuration as the ID of 1.
+$cfg['Servers'][$i]['verbose'] = 'example-database'; 
+$cfg['Servers'][$i]['host'] = 'localhost2';
+
+/**
+ * Second server used for connection with Pterodactyl
+ */
+$i++; // <- We increment again the $i value of 1, so this configuration as the ID of 2.
+$cfg['Servers'][$i]['verbose'] = 'example-database (Connection with Pterodactyl)'; 
 $cfg['Servers'][$i]['host'] = 'localhost';
 $cfg['Servers'][$i]['auth_type']     = 'signon';
 $cfg['Servers'][$i]['SignonSession'] = 'TokenSession';
 $cfg['Servers'][$i]['SignonURL']     = 'token.php';
 $cfg['Servers'][$i]['LogoutURL']     = 'token-logout.php';
-
-/**
- * Second server to use for normal connection
- */
-$i++;
-$cfg['Servers'][$i]['verbose'] = 'example-2'; 
-$cfg['Servers'][$i]['host'] = 'localhost2';
 ```
-Now you can connect normally to your Database Host by adding `?server=X` at the end of your url.
+Now you can connect normally to your database normally.
 
-For our example, the url will look like this : `https://database.example.xyz?server=2`
+In this case, the phpMyAdmin Server ID field in Pterodactyl needs to be set to 2, since the ID for the connection with Pterodactyl is also 2.
 
 ### Q: Why should I put a . at the beginning of my domain name when my Pterodactyl and phpMyAdmin installation are on a different subdomain?
 Let's say your Pterodactyl installation is on the subdomain `panel.example.xyz`, and your phpMyAdmin installation is on the subdomain `database.example.xyz`. You'll need to use `.example.xyz` as the cookie domaine in Pterodactyl and phpMyAdmin. Like this, the addon will be able to work on your two installations on two different subdomains.
