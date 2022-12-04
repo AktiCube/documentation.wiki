@@ -3,6 +3,8 @@
 Let's start with the modified files that must be returned to their original state.
 The list below contains the file to be modified, and the attached link the original file to be used to replace the file to be modified
 
+(Uninstallation instructions for Automatic-phpMyAdmin >= 2.0.0 will be done by the end of next week)
+
 ### For Pterodactyl 1.10 and higher (Automatic-phpMyAdmin < 2.0.0):
 - [`app/Http/Controllers/Api/Client/Servers/DatabaseController.php`](https://github.com/pterodactyl/panel/blob/release/v1.10.1/app/Http/Controllers/Api/Client/Servers/DatabaseController.php)
 - [`app/Models/Permission.php`](https://github.com/pterodactyl/panel/blob/release/v1.10.1/app/Models/Permission.php)
