@@ -91,6 +91,6 @@ Choose a name and a description. Then, for the URL, it needs to be the one of yo
 
 When the selected Database Host is none, this phpMyAdmin installation will be used for every Database Host when clicking on the button to connect to the database. But when there is one selected, it'll be this one that will be used when connecting to a database of this host.
 
-Finally, for the phpMyAdmin Server ID, in most cases it'll need to be set to `1`. But if you are using a normal connection on phpMyAdmin like said [here](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Q&A-(Automatic-phpMyAdmin)#q-how-can-i-connect-with-the-basic-interface-of-phpmyadmin-), you'll need to change that number to the corresponding configuration in phpMyAdmin.
+Finally, for the phpMyAdmin Server ID, in most cases it'll need to be set to `1`. But if you are using a normal connection on phpMyAdmin like said [here](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Q&A-(Automatic-phpMyAdmin)#q-how-can-i-connect-with-the-basic-interface-of-phpmyadmin-), you'll need to change that number to the corresponding configuration in phpMyAdmin. You can now save this installation !
 
 The addon is now fully configured. You can use it perfectly.
