@@ -24,21 +24,21 @@ Execute these commands :
 ### Ubuntu and Debian :
 
 ```BASH
-sudo curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -
-sudo apt-get install -y nodejs
+curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash -
+apt install -y nodejs
 ```
 
 ### CentOS 7 :
 
 ```BASH
-sudo curl -sL https://rpm.nodesource.com/setup_14.x | sudo -E bash -
+curl -sL https://rpm.nodesource.com/setup_16.x | sudo -E bash -
 sudo yum install -y nodejs yarn
 ```
 
 ### CentOS 8 :
 
 ```BASH
-curl -sL https://rpm.nodesource.com/setup_14.x | sudo -E bash -
+curl -sL https://rpm.nodesource.com/setup_16.x | sudo -E bash -
 sudo dnf install -y nodejs yarn
 ```
 
