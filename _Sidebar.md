@@ -1,6 +1,6 @@
 ### [Home](https://github.com/AktiCube/themes-and-addons-documentation/wiki)
 ### [Automatic-phpMyAdmin](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Automatic-phpMyAdmin)
-* [Introduction](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Introduction--(Automatic-phpMyAdmin))
+* [Introduction](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Introduction-(Automatic-phpMyAdmin))
 * [Installation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(Automatic-phpMyAdmin))
 * [Uninstallation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Uninstallation-(Automatic-phpMyAdmin))
 * [Q&A](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Q&A-(Automatic-phpMyAdmin))
