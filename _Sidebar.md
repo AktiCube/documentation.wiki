@@ -4,3 +4,6 @@
 * [Installation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(Automatic-phpMyAdmin))
 * [Uninstallation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Uninstallation-(Automatic-phpMyAdmin))
 * [Q&A](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Q&A-(Automatic-phpMyAdmin))
+### [Permission-Manager](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Permission-Manager)
+* [Introduction](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Introduction-(Permission-Manager))
+* [Installation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(Permission-Manager))
