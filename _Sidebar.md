@@ -7,3 +7,6 @@
 ### [Permission-Manager](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Permission-Manager)
 * [Introduction](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Introduction-(Permission-Manager))
 * [Installation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(Permission-Manager))
+### [Choosable-Start-Command](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Choosable-Start-Command)
+* [Introduction](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Introduction-(Choosable-Start-Command))
+* [Installation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(Choosable-Start-Command))
