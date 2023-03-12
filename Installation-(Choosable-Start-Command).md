@@ -52,3 +52,7 @@ yarn install
 Follow the PanelEdit_EN.txt or the PanelEdit_FR.txt file contained in the .zip file that you have downloaded.
 
 The addon is now fully configured. You can use it perfectly.
+
+# Configuration
+
+This section will be done later, for now, please join our [Discord](https://discord.gg/we3WzvFM5C) and open a ticket.
