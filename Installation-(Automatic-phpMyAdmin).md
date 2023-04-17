@@ -1,9 +1,9 @@
 # Prerequisites
 
 For the sake of this tutorial, we will assume that Pterodactyl, phpMyAdmin and the database hosts are already configured and installed. If this is not the case, here are some tutorials that may help you from other sources:
-- [Pterodactyl](https://pterodactyl.io/project/introduction.html)
+- [Pterodactyl 1.X.X](https://pterodactyl.io/project/introduction.html)
 - [Database Hosts](https://www.youtube.com/watch?v=C7Xo7WvHTYk)
-- [phpMyAdmin](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(phpMyAdmin))
+- [phpMyAdmin 5.2.1](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(phpMyAdmin))
 
 Please note that if you get a problem during a step, feel free to join our [Discord](https://discord.gg/we3WzvFM5C) to open a ticket.
 
