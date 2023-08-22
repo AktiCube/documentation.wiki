@@ -5,13 +5,6 @@ For the sake of this tutorial, we will assume that Pterodactyl is already config
 
 Please note that if you get a problem during a step, feel free to join our [Discord](https://discord.gg/we3WzvFM5C) to open a ticket.
 
-## Checking content
-
-In the .zip file downloaded after the purchase, and once unzipped, you will find three folders:
-- phpmyadmin : The files contained in this folder will allow the connection to phpMyAdmin
-
-If you are missing folders, download the addon again.
-
 # Installing Pterodactyl Side
 
 ## Installing NodeJS and yarn
