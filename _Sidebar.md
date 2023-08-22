@@ -10,3 +10,6 @@
 ### [Choosable-Start-Command](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Choosable-Start-Command)
 * [Introduction](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Introduction-(Choosable-Start-Command))
 * [Installation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(Choosable-Start-Command))
+### [Node-Backup](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Choosable-Start-Command)
+* [Introduction](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Introduction-(Node-Backup))
+* [Installation](https://github.com/AktiCube/themes-and-addons-documentation/wiki/Installation-(Node-Backup))
